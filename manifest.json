@@ -1,0 +1,10 @@
+{
+  "name": "Copy Browser TSV",
+  "id": 0,
+  "version": "1.0.0",
+  "author": "Jonathan Madelaine",
+  "conflicts": [],
+  "min_point_version": 50,
+  "max_point_version": 0,
+  "mod": 0
+}
